@@ -1,0 +1,35 @@
+.table-container {
+    overflow-x: auto;
+}
+.recipe-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.recipe-table th, .recipe-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.recipe-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.recipe-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.recipe-table tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+.truncate-title {
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

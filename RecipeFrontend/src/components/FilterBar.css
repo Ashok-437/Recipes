@@ -1,0 +1,21 @@
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+}
+
+.filter-bar input, .filter-bar button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.filter-bar button {
+  background-color: #28a745;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
